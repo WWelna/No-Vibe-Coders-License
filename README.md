@@ -20,6 +20,17 @@ In addition, the following restrictions apply:
   that used an Artificial Intelligence (AI) model and/or Large Language Model
   (LLM) to generate any portion of that other software's source code, binaries,
   or artwork.
+* The usage of this software is not authorized in the state of California nor are
+  residents of California authorized to be in possession of this software, either
+  in source or compiled binary form.
+* The usage and/or possession of this software, in either source or compiled
+  binary form, is not authorized in any legal jurisdiction where there is a
+  requirement of any age verification mechanism and/or identity verification
+  mechanism as a requirement to use this software under threat of criminal
+  and/or civil penalties.
+* If the unauthorized usage of this software results in financial penalties
+  towards the developer, William Welna, the responsible individual, corporation,
+  or other legal entity agrees to fully cover said financial penalties.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
