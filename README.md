@@ -23,6 +23,9 @@ In addition, the following restrictions apply:
 * The usage of this software is not authorized in the state of California nor are
   residents of California authorized to be in possession of this software, either
   in source or compiled binary form.
+* The usage of this software is not authorized in the state of Colorado nor are
+  residents of Colorado authorized to be in possession of this software, either
+  in source or compiled binary form.
 * The usage and/or possession of this software, in either source or compiled
   binary form, is not authorized in any legal jurisdiction where there is a
   requirement of any age verification mechanism and/or identity verification
